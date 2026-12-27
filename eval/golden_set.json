@@ -1,0 +1,38 @@
+﻿[
+  {
+    "id": "q1",
+    "question": "How many total claims are in fact_claims?",
+    "expected_sql": "SELECT COUNT(*) AS cnt FROM fact_claims",
+    "must_contain": ["1,200", "1200"]
+  },
+  {
+    "id": "q2",
+    "question": "How many claims have status Denied?",
+    "expected_sql": "SELECT COUNT(*) AS cnt FROM fact_claims WHERE status = 'Denied'",
+    "must_contain": ["282"]
+  },
+  {
+    "id": "q3",
+    "question": "How many claims have status Paid?",
+    "expected_sql": "SELECT COUNT(*) AS cnt FROM fact_claims WHERE status = 'Paid'",
+    "must_contain": ["918"]
+  },
+  {
+    "id": "q4",
+    "question": "Which denial code has the highest total billed amount?",
+    "expected_sql": "SELECT denial_code, SUM(billed_amount) FROM fact_claims WHERE denial_code IS NOT NULL GROUP BY 1 ORDER BY 2 DESC LIMIT 1",
+    "must_contain": ["PR-1"]
+  },
+  {
+    "id": "q5",
+    "question": "How many providers are in dim_providers?",
+    "expected_sql": "SELECT COUNT(*) FROM dim_providers",
+    "must_contain": ["20"]
+  },
+  {
+    "id": "q6",
+    "question": "How many distinct plans are in dim_plans?",
+    "expected_sql": "SELECT COUNT(*) FROM dim_plans",
+    "must_contain": ["3"]
+  }
+]
