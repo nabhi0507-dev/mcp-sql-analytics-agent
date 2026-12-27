@@ -19,3 +19,14 @@ A guarded, natural-language-to-SQL analytics assistant built with the **Model Co
 
 ## Run Evaluation
 python eval\run_eval.py
+
+
+
+## Screenshots
+
+![Screenshot 1](images/Screenshot%202026-12-27%20101244.png)
+![Screenshot 2](images/Screenshot%202026-12-27%20101307.png)
+![Screenshot 3](images/Screenshot%202026-12-27%20101321.png)
+![Screenshot 4](images/Screenshot%202026-12-27%20101331.png)
+![Screenshot 5](images/Screenshot%202026-12-27%20101343.png)
+![Screenshot 6](images/Screenshot%202026-12-27%20101410.png)
